@@ -1,4 +1,5 @@
 # Service-Auto-Desktop.
+https://www.figma.com/design/sDEAcs8bAi5JuOfaa24cpG/Service-Auto-%E2%80%93-Eviden%C8%9Ba-comenzilor?node-id=0-1&t=mk8j1EielJgkWITm-1
 Service Auto: ciclul de viață și cerințele aplicației
 1. Scopul aplicației
 Aplicația ține evidența comenzilor de reparație dintr-un service auto: înregistrarea clientului și a automobilului, urmărirea stării lucrărilor și calcularea devizului. Utilizatorii vizați sunt recepționerul, mecanicul și administratorul.
